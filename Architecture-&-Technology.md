@@ -6,6 +6,12 @@ This app will likely use the following architecture and technologies:
 ### Posenet Library
    * Posenet is a library that works in conjunction with Tensorflow. It allows for position detection by running real-time pose estimation in the browser.
 
+### Sass
+   * Sass will be used for basic splash page styling.
+
+### Canvas
+   * Canvas may be required for proper rendering of camera tracking in the browser.
+
 --
 
 ### Three.js (*bonus*)
