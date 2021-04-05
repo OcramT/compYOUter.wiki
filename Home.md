@@ -1,3 +1,8 @@
 Welcome to the compYOUter wiki!
 
-* [MVP List](https://github.com/OcramT/compYOUter/wiki/MVP-List)
+* Background & Overview
+* [Functionality & MVP List](https://github.com/OcramT/compYOUter/wiki/MVP-List)
+* Wireframes
+* Architecture & Technology
+* Implementation Timeline
+* (Bonus Features)
