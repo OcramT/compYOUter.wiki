@@ -1,11 +1,9 @@
-In ${AppName}, users will be able to:
+In compYOUter, users will be able to:
 
-[ ] do this thing
-[ ] do that thing
-[ ] do this other thing
-[ ] do that other thing
+* Use their webcam to engage with the application
+* Use their hands and/or body as controls to play a game
 
-In addition, this project will include:
+This project will include:
 
-[ ] this thing that is not really related to functionality, provides context
-[ ] this other thing I think is rad
+* Very basic graphics (I would love to incorporate rudimentary 3D graphics with three.js if I have time)
+* A soundtrack and sound effects
