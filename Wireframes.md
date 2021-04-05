@@ -1,1 +1,1 @@
-Wireframes go here
+![](https://github.com/OcramT/compYOUter/blob/main/src/images/compYOUter_wireframe.png)
