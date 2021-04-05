@@ -1,9 +1,9 @@
-###In compYOUter, users will be able to:
+### In compYOUter, users will be able to:
 
 * Use their webcam to engage with the application
 * Use their hands and/or body as controls to play a game
 
-###Game & Game Rules(subject to change):
+### Game & Game Rules(subject to change):
 
 * Theme will be a play on attack of the 50-ft woman movie
 * Retro vibes/styling
@@ -15,7 +15,7 @@
 * Increasing the speed of objects as time progresses
 * Tracking the user's score
 
-###This project will include:
+### This project will include:
 
 * Very basic graphics (I would love to incorporate rudimentary 3D graphics with three.js if I have time)
 * A soundtrack and sound effects
